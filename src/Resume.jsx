@@ -14,7 +14,7 @@ export default function Resume() {
             <time>Summer 2026</time>
           </article>
         </div>
-        <a className="arrow-link" href="https://drive.google.com/file/d/1C71IPKctFUtiuuSESJj4FfwwYbeCa1ba/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+        <a className="arrow-link" href="https://drive.google.com/file/d/1NccRS2m20zNvo8MCEjB1FSDCG8YFT4tM/view?usp=sharing" target="_blank" rel="noopener noreferrer">
           <strong>Resume</strong>
         </a>
       </div>
